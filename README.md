@@ -13,4 +13,4 @@ Le rapport est en cours de rédaction. Le développement de notre objet python p
 Le rapport présentera le travail effecté et des preuves théoriques sur la construction et la régularité de notre fonction de regret et sur les limites de notre algorithme. 
 
 L'objet python `GameMinizer` peut chercher les équilibres de Nash pour tout jeu à **n** joueurs avec un nombre d'actions pures fini pour chaque joueur.
-Notre objet python cherche les équilibres de Nash en minimisant une **Fonction de regret F** construite de telle façon que ses minimums globaux, atteints lorsque **F=0**, soient les équilibres recherchés. Finalement, nous avons analysé les limites de notre algorithme en présentants des jeux où l'algorithme ne converge que vers un minimum local ou point selle.
+Notre objet python cherche les équilibres de Nash en minimisant une **Fonction de regret F** construite de telle façon que ses minimums globaux, atteints lorsque **F=0**, soient les équilibres recherchés. Finalement, nous avons analysé les limites de notre algorithme en présentant des jeux où l'algorithme ne converge que vers un minimum local ou point selle.
